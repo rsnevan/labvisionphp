@@ -1,0 +1,17 @@
+{
+    "name": "labvision/1.0",
+    "description": "Lab Management System with Google Sheets Integration",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "guzzlehttp/guzzle": "^7.0",
+        "symfony/dom-crawler": "^5.0|^6.0",
+        "symfony/css-selector": "^5.0|^6.0",
+        "google/apiclient": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "LabVision\\": "src/"
+        }
+    }
+}
