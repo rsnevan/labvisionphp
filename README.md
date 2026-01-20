@@ -1,4 +1,4 @@
-LAB MANAGEMENT SYSTEM - SETUP INSTRUCTIONS
+IT LAB MANAGEMENT SYSTEM - SETUP INSTRUCTIONS
 ==========================================
 
 1. INSTALL DEPENDENCIES
@@ -81,3 +81,5 @@ LAB MANAGEMENT SYSTEM - SETUP INSTRUCTIONS
     - Lab status data is saved to local database
 
 For support, check the logs or documentation.
+
+This is a proprietary tool used within Groenkloof Student Computing, University of Pretoria. Originally in Python, converted to a web-based application using PHP.
